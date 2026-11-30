@@ -1610,7 +1610,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   const SizedBox(height: 5),
 
                   Text(
-                    '$dateText • '
+                    '$dateText â€¢ '
                     '${record['totalExercises']} exercises',
 
                     style: TextStyle(
@@ -1846,7 +1846,7 @@ class _HomeScreenState extends State<HomeScreen> {
         const SizedBox(height: 30),
 
         Text(
-          'FITME • VERSION 1.0',
+          'FITME â€¢ VERSION 1.0',
 
           textAlign: TextAlign.center,
 
@@ -2183,38 +2183,38 @@ class _HomeScreenState extends State<HomeScreen> {
     String subtitle,
     VoidCallback action,
   ) {
-    return ListTile(
-      contentPadding: EdgeInsets.zero,
-
-      onTap: action,
-
-      leading: Icon(
-        icon,
-        color: accent,
-        size: 27,
-      ),
-
-      title: Text(
-        title,
-
-        style: TextStyle(
-          color: textColor,
-          fontWeight: FontWeight.bold,
+    return Material(
+      color: Colors.transparent,
+      borderRadius: BorderRadius.circular(12),
+      child: ListTile(
+        contentPadding: EdgeInsets.zero,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(12),
         ),
-      ),
-
-      subtitle: Text(
-        subtitle,
-
-        style: TextStyle(
-          color: secondaryText,
-          fontSize: 12,
+        onTap: action,
+        leading: Icon(
+          icon,
+          color: accent,
+          size: 27,
         ),
-      ),
-
-      trailing: Icon(
-        Icons.chevron_right,
-        color: accent,
+        title: Text(
+          title,
+          style: TextStyle(
+            color: textColor,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+        subtitle: Text(
+          subtitle,
+          style: TextStyle(
+            color: secondaryText,
+            fontSize: 12,
+          ),
+        ),
+        trailing: Icon(
+          Icons.chevron_right,
+          color: accent,
+        ),
       ),
     );
   }
