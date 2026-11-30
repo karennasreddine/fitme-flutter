@@ -1,4 +1,4 @@
-# fitme_flutter
+# fitme
 
 A new Flutter project.
 

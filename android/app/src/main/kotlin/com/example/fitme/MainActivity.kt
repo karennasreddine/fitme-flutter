@@ -1,4 +1,4 @@
-package com.example.fitme_flutter
+package com.example.fitme
 
 import io.flutter.embedding.android.FlutterActivity
 
